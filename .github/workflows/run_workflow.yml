@@ -1,6 +1,4 @@
 on:
-  schedule:
-    - cron: 0 0 1 * * # midnight on 1st of month
   workflow_dispatch: 
     inputs:
       release:
@@ -12,7 +10,6 @@ name: run_workflow.yml
 
 jobs:
   states:
-    timeout-minutes: 2160
     runs-on: ubuntu-latest
     steps:
       - name: HPC zenodo token retrieve
